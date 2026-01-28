@@ -1,0 +1,44 @@
+{
+  "id": "college_004",
+  "name": "Sunrise University of Science and Technology",
+  "location": {
+    "city": "Hyderabad",
+    "state": "Telangana"
+  },
+  "established": 2015,
+  "type": "Private",
+  "affiliation": "NAAC, AICTE",
+  "courses": [
+    {
+      "name": "Biotechnology Engineering",
+      "duration": "4 years",
+      "fees": 105000,
+      "seats": 30
+    },
+    {
+      "name": "Chemical Engineering",
+      "duration": "4 years",
+      "fees": 98000,
+      "seats": 45
+    },
+    {
+      "name": "Aerospace Engineering",
+      "duration": "4 years",
+      "fees": 135000,
+      "seats": 5
+    },
+    {
+      "name": "Robotics and Automation",
+      "duration": "4 years",
+      "fees": 125000,
+      "seats": 40
+    }
+  ],
+  "rating": 4.2,
+  "contact": {
+    "phone": "+91-9876512345",
+    "email": "hello@sunrisetech.edu",
+    "website": "https://sunrise-demo.netlify.app"
+  },
+  "lastUpdated": "2026-01-28"
+}
